@@ -69,7 +69,7 @@ $('unlockBtn').addEventListener('click',()=>{
 $('secretAnswer').addEventListener('keydown',e=>{if(e.key==='Enter')$('unlockBtn').click();});
 $('giftBtn').addEventListener('click',()=>{$('giftReveal').hidden=false;$('giftBtn').hidden=true;celebrate();});
 $('shareBtn').addEventListener('click',()=>{
-  const message=`🎂 Birthday party confirmed!\n📅 ${$('summaryDate').textContent}\n📍 ${state.place}\n💰 ${state.budget}\n😂 No disappearing on party day!`;
+  const message=`👥 Date confirmed!\n📅 ${$('summaryDate').textContent}\n📍 ${state.place}\n💰 ${state.budget}\n😂 No disappearing on party day!`;
   window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
 });
 $('restartBtn').addEventListener('click',()=>{location.reload();});
