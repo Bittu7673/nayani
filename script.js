@@ -70,7 +70,8 @@ $('secretAnswer').addEventListener('keydown',e=>{if(e.key==='Enter')$('unlockBtn
 $('giftBtn').addEventListener('click',()=>{$('giftReveal').hidden=false;$('giftBtn').hidden=true;celebrate();});
 $('shareBtn').addEventListener('click',()=>{
   const message=`👥 Date confirmed!\n📅 ${$('summaryDate').textContent}\n📍 ${state.place}\n💰 ${state.budget}\n😂 No disappearing on party day!`;
-  window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+  const url='https://api.whatsapp.com/send?text='+encodeURIComponent(message);
+  location.href=url;
 });
 $('restartBtn').addEventListener('click',()=>{location.reload();});
 
