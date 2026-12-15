@@ -127,3 +127,12 @@ $('musicBtn').addEventListener('click',async()=>{
   if(!Context){$('musicBtn').textContent='Sound unavailable';return;}
   try{audioCtx=audioCtx||new Context();await audioCtx.resume();musicOn=true;playNote();musicTimer=setInterval(playNote,400);$('musicBtn').textContent='🔊 Sound on';$('musicBtn').setAttribute('aria-pressed','true');}catch(e){$('musicBtn').textContent='Sound unavailable';}
 });
+// Show friend photo on the homepage
+(function(){
+  const frame=$('heroPhoto');
+  const img=new Image();
+  img.alt='Friend photo';
+  img.onload=()=>{frame.replaceChildren(img);};
+  img.onerror=()=>{console.warn('friend.jpg not found, keeping placeholder');};
+  img.src=FRIEND_PHOTO;
+})();
