@@ -5,7 +5,7 @@ const screens = ['welcome','party','budget','date','place','contract','secret','
 const $ = id => document.getElementById(id);
 const state = {budget:'',date:'',place:''};
 let noAttempts = 0;
-const jokes = ['Are you serious? 🤨',"Don't be so cruel! 😂",'Nice try, Bou! 😎','Your BF is Waiting! 🍕','Just click YES! 🤣','NO is on vacation! 🏖️'];
+const jokes = ['Are you serious? 🤨',"Don't be so cruel! 😂",'Nice try, friend! 😎','Your friend is Waiting! 🍕','Just click YES! 🤣','NO is on vacation! 🏖️'];
 
 function showScreen(id){
   screens.forEach(name => { const el=$(name); el.hidden=name!==id; el.classList.toggle('active',name===id); });
